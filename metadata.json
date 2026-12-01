@@ -1,0 +1,6 @@
+{
+  "name": "Type Mandal",
+  "description": "100% offline-capable mobile web and PWA typing practice and typing test studio built for physical OTG and Bluetooth keyboards, featuring ergonomic coaching content, WPM ranks, and offline PNG & PDF certificates. Created by Sourav Mandal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

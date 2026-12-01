@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Type Mandal — Offline Typing Practice & Test</title>
+    <meta name="description" content="100% offline-capable mobile web and PWA typing practice and typing test studio for physical OTG and Bluetooth keyboards. Created by Sourav Mandal." />
+    <meta property="og:title" content="Type Mandal — Offline Typing Practice & Test" />
+    <meta property="og:description" content="100% offline-capable mobile web and PWA typing practice and typing test studio for physical OTG and Bluetooth keyboards. Created by Sourav Mandal." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0E1116" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Type Mandal" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('type_mandal_theme_v1');
+          var root = document.documentElement;
+          if (saved === 'light') {
+            root.classList.remove('dark');
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', '#F7F8FA');
+          } else {
+            root.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F8FA] text-[#111827] dark:bg-[#0E1116] dark:text-[#E6EAF0] antialiased selection:bg-amber-500/25">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
